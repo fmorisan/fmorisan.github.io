@@ -4,35 +4,37 @@
     <title>Felipe Buiras</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
     <link href="main.css" rel="stylesheet">
-    <script src="index.js">
-    </script>
+    <script src="index.js"></script>
   </head>
   <body>
     <header>
-      <h1 class="terminal-header">
-        <span class="header-content">Felipe Buiras</span>
-        <span class="cursor-blink">█</span>
+      <h1 class="name">
+        <span class="header-content">Felipe Buiras</span><span class="cursor-blink"></span>
       </h1>
     </header>
     <main>
       <section class="intro">
         <p>
-          Blockchain SWE | CTO @ Viridian Advisor
+          Backend & Systems Engineer | Blockchain Infrastructure
         </p>
         <p>
-          La Plata, Buenos Aires, Argentina 🇦🇷
+          CTO @ Viridian Advisor
+        </p>
+        <p>
+          La Plata, Buenos Aires, Argentina
         </p>
         <p>
           Writing code since 2011, professionally since 2016.
           I've been working in the blockchain scene since 2017.
         </p>
         <p>
-          Backend person, infra architect, smart contract dev.
-          My preferred backend stack is based on Python, but Typescript and Rust are fine options too.
+          Backend person at heart - Rust and Go for systems work, Python (Django/Flask) when I want to move fast.
+          Also write smart contracts and build out custody and infrastructure when needed.
         </p>
         <p>
           Even though I'm not a frontend person, I do build interfaces from time to time.
@@ -52,81 +54,125 @@
         </p>
       </section>
       <section class="work-experience">
-        <h2 class="terminal-header">
-          <span class="header-content">Work Experience</span>
-        </h2>
-    <div class="left-align work-content">
-    
-    <p data-start-date="2023-07-01" data-is-current="true"><strong>CTO</strong> - <strong>Viridian Advisor</strong> (Jul 2023 - Present) [<span class="duration">2yr, 11 mos</span>]</p>
-    <p>
-      <p>Joined as the first technical advisor, creating custom solutions for financial transparency and auditability of the Monetalis Clydesdale RWA project within Maker.</p>
-      <p>Led the design and reference implementation of Sky's Accesibility Rewards program, which was critical in retaining market leadership during Maker's rebranding to Sky.</p>
-      <p>Developed open-source tools and dashboards for the wider Sky community to get verified insights about the protocol's key financial metrics.</p>
-    </p>
+        <h2 class="section-label">Work Experience</h2>
+        <div class="work-content">
 
-    <p><strong>Growth CU Technical Lead</strong> - <strong>MakerDAO</strong> (Sep 2021 - Jul 2023) [2yr, 1 mo]</p>
-    <p>
-      <p>Leading the technical integration of several high profile partners into the Maker ecosystem, offering both technical support as well as documentation and helping with the architecture of solutions that plug into the protocol.</p>
-      <p>Developing tools that extend the Business Development team’s ability to close deals with Tier 1 partners.</p>
-      <p>Expanding the protocol with custom developments that further the growth of the protocol, such as reimplementations of novel liquidation systems and governance.</p>
-    </p>
-
-    <hr />
-
-    <p><strong>VP Web3</strong> - <strong>Num Finance</strong> (Mar 2023 - Sep 2024) [1yr, 6 mos]</p>
-    <p>
-      <p>Led the development of Num Finance's onchain offerings, which captured ~$1.5M TVL in the week after launch</p>
-      <ul>
-        <li>Num Stable ERC20 smart contracts, with support for Meta Transactions</li>
-        <li>Num ETF token "Vending Machine" contract, which allows users to acquire Real World Asset tracking tokens, while observing both operational and regulatory requirements</li>
-        <li>An ERC-4626 compliant yield offering smart contract which enables onchain yield to be harnessed by Num Stables holders</li>
-      </ul>
-
-      <p>Oversaw the implementation of onchain leverage structures and products relating to Num's onchain yield offering.</p>
-
-      <p>Integrated Num's backend services with Fireblocks, in order to provide services to clients which integrate with Num Finance's PoS solution, previously known as NumPay.</p>
-      <ul>
-          <li>Designed the Transaction Authorization Policy</li>
-          <li>Solved technical challenges related to user operations within the platform - mostly related to regulatory requirements</li>
-          <li>Designed the backend crypto transaction flow for the onramp and offramp sides of the user journey</li>
-          <li>Provided actionable analytics data to our operations team</li>
-      </ul>
-    </p>
-
-    <hr />
-
-    <p><strong>Sr. Blockchain Engineer</strong> - <strong>Protofire</strong> (Apr 2020 - Nov 2021) [1yr, 8 mos]</p>
-    <p>
-      <p>Worked in various projects, including:</p>
-
-      <p>Setting up custom Chainlink Oracles for DexFreight, the open Logistics Network.</p>
-
-      <p>Setting up a Balancer adapter in order for the AAVE AMM market to be able to accept Balancer LPs as collateral.</p>
-
-      <p>Building a DAO-centered project from the ground up, which is focused on the curation of data by its members.</p>
-      <p>Architected the whole on-chain implementation of this system, integrating various codebases such as</p>
-        <ul>
-          <li>Band Protocol (for our curation codebase)</li>
-          <li>Aragon (for the governance codebase)</li>
-          <li>Bancor (for our tokenomics base)</li>
-        </ul>
-      <p>Customized interactions and behaviours on these codebases to build what our client expected.</p>
-      <p>Built adapters between all codebases in order to build a functional product in little time.</p>
-      <p>Helped design the project's token economics.</p>
-
-      <p>Led integrations of the Chainlink protocol into multiple blockchains, including:</p>
-        <ul>
-          <li>xDai</li>
-          <li>Avalanche</li>
-          <li>Celo</li>
-          <li>Plasm</li>
-          <li>Klatyn</li>
-        </ul>
-      <p>as well as setting up and maintaining price feeds on several test networks.</p>
-    </p>
-        <hr />
-        <p>See previous work experience on my <a href="https://linkedin.com/in/fmorisan">LinkedIn profile</a></p>
+    <p class="job-header" data-start-date="2026-01-01" data-is-current="true"><strong>CTO</strong> - <strong>Viridian Advisor</strong> (Jan 2026 - Present) [<span class="duration">0 mos</span>]</p>
+    <div>
+      <p>Joined as the first technical hire - now leading all engineering.</p>
+      <p>Built high-availability Rust backend services for acquiring and servicing financial transparency data of
+        Real World Asset projects within the Sky ecosystem.</p>
+      <p>Designed and implemented the reference architecture for Sky's Accessibility Rewards program infrastructure
+        - on-chain data acquisition via Helios light clients, storage, derivative data calculation, and results caching.</p>
+      <p>Currently working on backend services for on-chain data collection (through Dune Analytics) presented in
+        human-readable formats, plus AI-enabled tooling like MCP servers for responsive financial reporting.</p>
     </div>
+
+    <hr />
+
+    <p class="job-header"><strong>Technical Lead</strong> - <strong>Sky (fka MakerDAO)</strong> (Nov 2021 - Jan 2026) [4yr, 2 mos]</p>
+    <div>
+      <p>Sky is one of the leading decentralised stablecoin issuers (formerly MakerDAO).</p>
+      <p>Led the design and delivery of payments infrastructure for the Accessibility Rewards program and Integrator
+        Boost - both event-driven systems handling real financial flows at protocol scale, running across Ethereum and Solana.</p>
+      <p>Managed a team of three full-time engineers, producing actionable analytics and keeping the program running smoothly.</p>
+      <p>Also produced technical documentation for BDs and external integrators, which meant clean API abstractions
+        and close attention to security boundaries.</p>
+    </div>
+
+    <hr />
+
+    <p class="job-header"><strong>Blockchain Engineer</strong> - <strong>Num Finance</strong> (Mar 2023 - Nov 2024) [1yr, 8 mos]</p>
+    <div>
+      <p>Num Finance was a local stablecoin provider in Buenos Aires - captured ~$5M TVL in its first month.</p>
+      <p>Built the full smart contract suite for the stablecoin and its supporting TypeScript backend infrastructure.</p>
+      <p>Set up the asset custody pipeline end-to-end using Fireblocks and in-house development, tailored to fit
+        the finance team's existing workflows.</p>
+      <p>Led on-chain deposit notifications and pipeline runs through Amazon SQS (later migrated to Apache Kafka).</p>
+      <p>Implemented custody-side integrations with Morpho and Uniswap via backoffice-triggered AWS KMS-signed
+        transactions on Fireblocks, with controls for peg support, liquidity availability, and yield payments to depositors.</p>
+    </div>
+
+    <hr />
+
+    <p class="job-header"><strong>Blockchain Engineer</strong> - <strong>ProtoFire</strong> (Apr 2020 - Nov 2021) [1yr, 7 mos]</p>
+    <div>
+      <p>ProtoFire delivers robust backend solutions for blockchain projects.</p>
+      <p>Led the integration of Chainlink Data Feeds across major L2 networks, including Optimism and Arbitrum.
+        This meant deep-dives into Chainlink's Go source code, RPC infrastructure, and oracle reliability.</p>
+      <p>Also worked on an on-chain encyclopedia using Aragon and Band Protocol, and experimented with the UMA codebase.</p>
+      <p>Shipped oracle integrations across xDai, Avalanche, Celo, and other chains, plus Aave AMM market adapters and a Balancer LP collateral integration.</p>
+    </div>
+
+    <hr />
+
+    <p class="job-header"><strong>Blockchain and Backend Developer</strong> - <strong>DTecDeal</strong> (Oct 2019 - Apr 2020) [6 mos]</p>
+    <div>
+      <p>DTecDeal brought real-world trade contracts to the blockchain.</p>
+      <p>Contributed to their Python/Django backend (harnessing RabbitMQ for smart contract state change handling)
+        while developing their Solidity-based smart contracts.</p>
+    </div>
+
+    <hr />
+
+    <p class="job-header"><strong>Blockchain and Backend Developer</strong> - <strong>Maecenas Fine Art Ltd.</strong> (Jan 2018 - Oct 2019) [1yr, 9 mos]</p>
+    <div>
+      <p>Maecenas tokenized fine art assets on Ethereum.</p>
+      <p>Developed and maintained smart contracts alongside Python backend services, working with a multidisciplinary
+        team with a strong focus on security and correctness.</p>
+    </div>
+
+    <hr />
+
+    <p class="job-header"><strong>Full Stack Web Developer</strong> - <strong>Devsar S.A.</strong> (Jan 2017 - Jan 2018) [1yr]</p>
+    <div>
+      <p>Devsar is a local software development house delivering solutions to global clients.</p>
+      <p>Contributed to Django applications, web service and infrastructure design, front-end integrations,
+        and integrations with a major local fintech firm's web services.</p>
+    </div>
+
+        </div>
+      </section>
+      <section class="skills">
+        <h2 class="section-label">Skills</h2>
+        <div class="skills-content">
+          <div class="skill-group-label">Systems & Backend</div>
+          <div class="skills-pills">
+            <span class="skill-pill">Rust</span>
+            <span class="skill-pill">Go</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">Django</span>
+            <span class="skill-pill">Flask</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">Event-driven Architecture</span>
+            <span class="skill-pill">API Design</span>
+            <span class="skill-pill">RPC Integrations</span>
+          </div>
+          <div class="skill-group-label">Custody & Infra</div>
+          <div class="skills-pills">
+            <span class="skill-pill">Fireblocks</span>
+            <span class="skill-pill">Multi-sig Wallets</span>
+            <span class="skill-pill">Transaction Auth Policies</span>
+            <span class="skill-pill">Managed Keys</span>
+          </div>
+          <div class="skill-group-label">Blockchain</div>
+          <div class="skills-pills">
+            <span class="skill-pill">Solidity</span>
+            <span class="skill-pill">DeFi Protocols</span>
+            <span class="skill-pill">Smart Contract Security</span>
+          </div>
+          <div class="skill-group-label">Frontend</div>
+          <div class="skills-pills">
+            <span class="skill-pill">React.js</span>
+            <span class="skill-pill">Vue.js</span>
+          </div>
+          <div class="skill-group-label">Languages</div>
+          <div class="skills-pills">
+            <span class="skill-pill">English (fluent)</span>
+            <span class="skill-pill">Spanish (native)</span>
+          </div>
+        </div>
       </section>
     </main>
   </body>
